@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9182b"/>
+      <stop offset="1" stop-color="#681019"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#14070a"/>
+  <path d="M256 46 428 98v177c0 90-65 154-172 191C149 429 84 365 84 275V98z" fill="url(#bg)" stroke="#f4c542" stroke-width="22"/>
+  <path d="M258 115c-17 44 24 58 2 96-15 26-47 30-47 76 0 41 31 74 70 74s72-32 72-74c0-60-57-78-48-132-21 10-37 27-44 47-15-22-15-54-5-87z" fill="#f4c542"/>
+  <text x="256" y="425" text-anchor="middle" fill="#fff8f1" font-family="Arial,sans-serif" font-size="54" font-weight="900">QG TAF</text>
+</svg>
